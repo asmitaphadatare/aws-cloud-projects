@@ -33,4 +33,3 @@ This project demonstrates my practical learning of Amazon EC2.
 - Learned basic cloud infrastructure management.
 
 ## Screenshots
-Add screenshots of your actual implementation here.
