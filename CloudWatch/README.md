@@ -34,5 +34,6 @@ This project demonstrates my learning of Amazon CloudWatch, a monitoring and obs
 - Dashboards
 - Infrastructure Monitoring
 
-## Project Status
-Documentation created. Practical implementation to be completed.
+## Project status
+Hands-on practice completed. Documentation covers the AWS service concepts, configuration steps, and practical learning.
+
