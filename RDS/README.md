@@ -35,4 +35,4 @@ This project demonstrates my learning of Amazon Relational Database Service (RDS
 - Cloud Database Monitoring
 
 ## Project Status
-Documentation created. Practical implementation to be completed.
+Hands-on practice completed. Documentation covers the AWS service concepts, configuration steps, and practical learning.
